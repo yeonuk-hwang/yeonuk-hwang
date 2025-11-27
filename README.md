@@ -4,17 +4,17 @@
 
 ## 🛠️ Tech Stack
 
-**Backend:** Python (FastAPI), TypeScript (Nest.js), Node.js
-**Frontend:** React
-**Cloud & DevOps:** AWS, Terraform, GitHub Actions, Bash
-**Databases:** PostgreSQL, DynamoDB
-**Tools:** Playwright, Docker, Git, Linux
+- **Backend:** Python (FastAPI), TypeScript (Nest.js), Node.js
+- **Frontend:** React
+- **Cloud & DevOps:** AWS, Terraform, GitHub Actions, Bash
+- **Databases:** PostgreSQL, DynamoDB
+- **Tools:** Playwright, Docker, Git, Linux
 
 ## 🚀 What I Do
 
 I build scalable web applications and automate workflows. Recently:
 
-- Migrated legacy system to AWS serverless → **93% cost reduction**
+- Migrated legacy system to AWS serverless → **93% cost reduction ($73 -> $5)**
 - Built internal tools managing **3,000+ users** and **6,000+ records**
 - Created web automation tools reducing manual processes from **2 hours → 5 minutes**
 
